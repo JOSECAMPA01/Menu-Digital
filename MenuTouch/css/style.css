@@ -1,0 +1,141 @@
+
+:root{
+  --green:#38e27d;
+  --yellow:#ffd966;
+  --red:#ff4d4d;
+  --bg:#0b0b0b;
+  --card:#141414;
+}
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:#fff;
+}
+
+/* ================= HEADER ================= */
+header{
+  text-align:center;
+  padding:20px;
+  border-bottom:1px solid #222;
+}
+header h1{color:var(--green);}
+
+/* ================= SECCIONES ================= */
+.section{padding:25px;}
+.section h2{
+  color:var(--green);
+  margin-bottom:15px;
+}
+
+/* ================= GRID ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:12px;
+  padding:18px;
+  text-align:center;
+  color:var(--green);
+}
+.card:active{transform:scale(.96);}
+
+/* ================= BLOQUEAR SCROLL FONDO ================= */
+body.modal-open{
+  overflow:hidden;
+}
+
+/* ================= MODAL OVERLAY ================= */
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.85);
+  z-index:9999;
+
+  display:none;
+  align-items:center;
+  justify-content:center;
+}
+
+.modal.active{
+  display:flex;
+}
+
+/* ================= MODAL CONTENEDOR ================= */
+.modal-content{
+  background:#0f0f0f;
+  width:90%;
+  max-width:850px;
+
+  /* ALTURA CONTROLADA */
+  max-height:85vh;
+
+  display:flex;
+  flex-direction:column;
+
+  border-radius:15px;
+  overflow:hidden; /* CLAVE */
+}
+
+/* ================= TITULO ================= */
+.modal h3{
+  color:var(--green);
+  margin:20px 25px 15px;
+  text-align:center;
+}
+
+/* ================= CONTENIDO SCROLL ================= */
+/* NO necesitas modal-body en HTML */
+.modal-content{
+  overflow-y:auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ================= ITEMS ================= */
+.item{margin-bottom:14px; padding:0 25px;}
+.item-name{color:var(--green);font-size:18px;}
+.item-desc{color:var(--yellow);font-size:14px;}
+.item-price{color:var(--red);font-weight:bold;}
+
+/* ================= FOOTER FIJO ================= */
+.modal-footer{
+  position:sticky;
+  bottom:0;
+
+  padding:20px;
+  background:#0f0f0f;
+  border-top:1px solid #222;
+
+  display:flex;
+  justify-content:center;
+}
+
+/* ================= BOTON CERRAR ================= */
+.close{
+  width:100%;
+  max-width:320px;
+  padding:16px 0;
+  font-size:18px;
+  font-weight:bold;
+
+  background:#0f0f0f;
+  color:#38e27d;
+
+  border:2px solid #38e27d;
+  border-radius:14px;
+
+  cursor:pointer;
+  transition:.25s;
+}
+
+.close:hover,
+.close:active{
+  background:#38e27d;
+  color:#000;
+}
+

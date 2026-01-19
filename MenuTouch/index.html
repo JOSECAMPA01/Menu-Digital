@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú Digital</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>MENÚ DIGITAL</h1>
+</header>
+
+<!-- SECCIONES -->
+<div class="section">
+<h2>Breakfast</h2>
+<div class="grid">
+  <div class="card" onclick="openModal('breakfast_plates')">Breakfast Plates</div>
+  <div class="card" onclick="openModal('breakfast_burritos')">Breakfast Burritos</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Tacos & Burritos</h2>
+<div class="grid">
+  <div class="card" onclick="openModal('tacos')">Tacos</div>
+  <div class="card" onclick="openModal('mini_tacos')">3 Mini Tacos</div>
+  <div class="card" onclick="openModal('burritos')">Burritos</div>
+  <div class="card" onclick="openModal('rolled_tacos')">Rolled Tacos</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Especialidades</h2>
+<div class="grid">
+  <div class="card" onclick="openModal('quesadillas')">Quesadillas</div>
+  <div class="card" onclick="openModal('tortas')">Tortas</div>
+  <div class="card" onclick="openModal('nachos')">Nachos & Fries</div>
+  <div class="card" onclick="openModal('chips')">Chips, Fries & Tostadas</div>
+  <div class="card" onclick="openModal('combinations')">Combinations</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Sopas & Mariscos</h2>
+<div class="grid">
+  <div class="card" onclick="openModal('soup')">Soup</div>
+  <div class="card" onclick="openModal('mariscos_soup')">Mariscos Soup</div>
+  <div class="card" onclick="openModal('mariscos')">Mariscos</div>
+  <div class="card" onclick="openModal('appetizer')">Appetizer</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Extras</h2>
+<div class="grid">
+  <div class="card" onclick="openModal('extras')">+ Extras</div>
+  <div class="card" onclick="openModal('sides')">Sides</div>
+  <div class="card" onclick="openModal('kids')">Kids Menu</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Bebidas</h2>
+<div class="grid">
+  <div class="card" onclick="openModal('aguas')">Aguas Frescas</div>
+  <div class="card" onclick="openModal('imported')">Imported Beers</div>
+  <div class="card" onclick="openModal('domestic')">Domestic Beers</div>
+  <div class="card" onclick="openModal('draft')">Draft Beers</div>
+  <div class="card" onclick="openModal('wines')">Wines & Margaritas</div>
+  <div class="card" onclick="openModal('drinks')">Drinks</div>
+</div>
+</div>
+
+<!-- ========== MODALES COMPLETOS ========== -->
+
+<!-- BREAKFAST PLATES -->
+<div id="breakfast_plates" class="modal"><div class="modal-content">
+
+<h3>Breakfast Plates</h3>
+<div class="item"><div class="item-name">Machaca</div><div class="item-desc">Scrambled eggs mixed with shredded beef, bell peppers, onions & cheese</div><div class="item-price">$17.00</div></div>
+<div class="item"><div class="item-name">Chilaquiles</div><div class="item-desc">Crispy corn tortillas with red sauce, eggs & sour cream</div><div class="item-price">$17.00</div></div>
+<div class="item"><div class="item-name">Huevos Rancheros</div><div class="item-desc">Two eggs on crispy tortilla topped with ranchero sauce & cheese</div><div class="item-price">$16.00</div></div>
+<div class="item"><div class="item-name">Huevos con Jamón</div><div class="item-desc">Scrambled eggs with ham</div><div class="item-price">$16.00</div></div>
+<div class="item"><div class="item-name">Huevos a la Mexicana</div><div class="item-desc">Eggs with bell pepper, onion & tomato</div><div class="item-price">$16.00</div></div>
+<div class="item"><div class="item-name">Chorizo con Huevo</div><div class="item-desc">Chorizo with eggs</div><div class="item-price">$16.00</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- BREAKFAST BURRITOS -->
+<div id="breakfast_burritos" class="modal"><div class="modal-content">
+
+<h3>Breakfast Burritos</h3>
+<div class="item"><div class="item-name">Chorizo</div><div class="item-desc">Chorizo, eggs, beans & cheese</div><div class="item-price">$11.50</div></div>
+<div class="item"><div class="item-name">Machaca</div><div class="item-desc">Eggs, shredded beef, bell peppers & onions</div><div class="item-price">$12.50</div></div>
+<div class="item"><div class="item-name">Sunrise</div><div class="item-desc">Ham, bacon, eggs, beans, potato & cheese</div><div class="item-price">$13.50</div></div>
+<div class="item"><div class="item-name">Potato</div><div class="item-desc">Potato, eggs, beans & cheese</div><div class="item-price">$12.50</div></div>
+<div class="item"><div class="item-name">Ham & Egg</div><div class="item-desc">Ham, eggs, beans & cheese</div><div class="item-price">$11.50</div></div>
+<div class="item"><div class="item-name">Bacon & Eggs</div><div class="item-desc">Bacon, eggs, beans & cheese</div><div class="item-price">$11.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- TACOS -->
+<div id="tacos" class="modal"><div class="modal-content">
+
+<h3>Tacos</h3>
+<div class="item"><div class="item-name">Birria</div><div class="item-desc">Onion & cilantro</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Asada</div><div class="item-desc">Guacamole & pico de gallo</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Pollo Asado</div><div class="item-desc">Guacamole & pico de gallo</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Fish</div><div class="item-desc">Beer battered fish, creamy sauce & cabbage</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Cabeza</div><div class="item-desc">Onion & cilantro</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Adobada</div><div class="item-desc">Cilantro, onion & guacamole</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Carnitas</div><div class="item-desc">Guacamole & pico de gallo</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Taco de Papa</div><div class="item-desc">Crispy shell, lettuce, sour cream & cheese</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Shrimp</div><div class="item-desc">Grilled shrimp, chipotle sauce & cheese</div><div class="item-price">$5.49</div></div>
+<div class="item"><div class="item-name">Beef</div><div class="item-desc">Crispy shell, lettuce, cheese & pico de gallo</div><div class="item-price">$5.49</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- 3 MINI TACOS -->
+<div id="mini_tacos" class="modal"><div class="modal-content">
+
+<h3>3 Mini Tacos</h3>
+<div class="item"><div class="item-name">Adobada</div><div class="item-desc">Onion, cilantro & guacamole</div><div class="item-price">$12.50</div></div>
+<div class="item"><div class="item-name">Cabeza</div><div class="item-desc">Onion & cilantro</div><div class="item-price">$12.50</div></div>
+<div class="item"><div class="item-name">Asada</div><div class="item-desc">Pico de gallo & guacamole</div><div class="item-price">$12.50</div></div>
+<div class="item"><div class="item-name">Birria</div><div class="item-desc">Onion & cilantro</div><div class="item-price">$12.50</div></div>
+<div class="item"><div class="item-name">Pollo Asado</div><div class="item-desc">Pico de gallo & guacamole</div><div class="item-price">$12.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- ROLLED TACOS -->
+<div id="rolled_tacos" class="modal"><div class="modal-content">
+
+<h3>Rolled Tacos</h3>
+<div class="item"><div class="item-name">3 Rolled Tacos</div><div class="item-desc">Topped with guacamole & cheese</div><div class="item-price">$6.95</div></div>
+<div class="item"><div class="item-name">5 Rolled Tacos</div><div class="item-desc">Topped with guacamole & cheese</div><div class="item-price">$9.50</div></div>
+<div class="item"><div class="item-name">12 Rolled Tacos</div><div class="item-desc">Topped with guacamole & cheese</div><div class="item-price">$19.00</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- BURRITOS -->
+<div id="burritos" class="modal"><div class="modal-content">
+
+<h3>Burritos</h3>
+
+<div class="item"><div class="item-name">Carne Asada</div><div class="item-desc">Guacamole & pico de gallo</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Pollo Asado</div><div class="item-desc">Guacamole & pico de gallo</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Chile Relleno</div><div class="item-desc">Chile relleno, rice, lettuce, pico & cheese</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">California</div><div class="item-desc">Carne asada, fries, cheese, sour cream & pico</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Fajitas</div><div class="item-desc">Carne asada, pollo or shrimp, peppers & onions</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Fish</div><div class="item-desc">Beer battered fish, creamy sauce & cabbage</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Veggie</div><div class="item-desc">Rice, beans, lettuce, guacamole & pico</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Surf & Turf</div><div class="item-desc">Carne asada & shrimp, chipotle sauce</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Ranchero</div><div class="item-desc">Beans, rice, ranchero sauce & cheese</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Bean & Cheese</div><div class="item-desc">Refried beans & cheese</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Diablo</div><div class="item-desc">Shrimp, diablo sauce, rice & sour cream</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Adobada</div><div class="item-desc">Cilantro, onion & guacamole</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Cabeza</div><div class="item-desc">Onions & cilantro</div><div class="item-price">$18.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- QUESADILLAS -->
+<div id="quesadillas" class="modal"><div class="modal-content">
+
+<h3>Quesadillas</h3>
+
+<div class="item"><div class="item-name">Meat Quesadilla</div><div class="item-desc">Choice of meat, cheese & tortilla</div><div class="item-price">$12.00</div></div>
+<div class="item"><div class="item-name">Cheese Quesadilla</div><div class="item-desc">Melted cheese on flour tortilla</div><div class="item-price">$7.45</div></div>
+<div class="item"><div class="item-name">Mulitas</div><div class="item-desc">Birria, cheese, cilantro & onion</div><div class="item-price">$11.99</div></div>
+<div class="item"><div class="item-name">Smoky Quesadilla</div><div class="item-desc">Meat, cheese, pico, guacamole & sour cream</div><div class="item-price">$14.00</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- TORTAS -->
+<div id="tortas" class="modal"><div class="modal-content">
+
+<h3>Tortas</h3>
+
+<div class="item"><div class="item-name">Torta Carne Asada</div><div class="item-desc">Beans, lettuce, pico de gallo, guacamole & cheese</div><div class="item-price">$15.50</div></div>
+<div class="item"><div class="item-name">Torta Pollo Asado</div><div class="item-desc">Beans, lettuce, pico, guacamole & cheese</div><div class="item-price">$15.50</div></div>
+<div class="item"><div class="item-name">Torta de Machaca</div><div class="item-desc">Lettuce, guacamole & cheese</div><div class="item-price">$15.50</div></div>
+<div class="item"><div class="item-name">Torta de Chorizo</div><div class="item-desc">Lettuce, guacamole & cheese</div><div class="item-price">$15.50</div></div>
+<div class="item"><div class="item-name">Torta de Adobada</div><div class="item-desc">Beans, lettuce, pico & guacamole</div><div class="item-price">$15.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- NACHOS & FRIES -->
+<div id="nachos" class="modal"><div class="modal-content">
+
+<h3>Nachos & Fries</h3>
+
+<div class="item"><div class="item-name">Super Nachos</div><div class="item-desc">Chips, beans, cheese, guacamole & sour cream</div><div class="item-price">$18.00</div></div>
+<div class="item"><div class="item-name">Carne Asada Fries</div><div class="item-desc">Fries, carne asada, cheese, sour cream & guacamole</div><div class="item-price">$18.00</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- CHIPS, FRIES & TOSTADAS -->
+<div id="chips" class="modal"><div class="modal-content">
+
+<h3>Chips, Fries & Tostadas</h3>
+
+<div class="item"><div class="item-name">Loaded Fries or Chips</div><div class="item-desc">Meat, cheese, guacamole, sour cream & pico</div><div class="item-price">$19.95</div></div>
+<div class="item"><div class="item-name">Tostada</div><div class="item-desc">Beef or chicken, beans, lettuce & cheese</div><div class="item-price">$7.95</div></div>
+<div class="item"><div class="item-name">Bean Tostada</div><div class="item-desc">Beans, cheese, lettuce & pico</div><div class="item-price">$6.95</div></div>
+<div class="item"><div class="item-name">Taco Salad</div><div class="item-desc">Fried tortilla shell, meat, beans & lettuce</div><div class="item-price">$13.95</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- COMBINATIONS -->
+<div id="combinations" class="modal"><div class="modal-content">
+
+<h3>Combinations</h3>
+
+<div class="item"><div class="item-name">Meat Plate</div><div class="item-desc">Carne asada or pollo, rice, beans & tortillas</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Steak Ranchero Plate</div><div class="item-desc">Steak with ranchero sauce & rice</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Chimichanga</div><div class="item-desc">Fried burrito with guacamole & sour cream</div><div class="item-price">$16.99</div></div>
+<div class="item"><div class="item-name">Chile Verde Plate</div><div class="item-desc">Pork in tomatillo sauce</div><div class="item-price">$18.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- SOUP -->
+<div id="soup" class="modal"><div class="modal-content">
+
+<h3>Soup</h3>
+
+<div class="item"><div class="item-name">Caldo de Res</div><div class="item-desc">Beef soup with vegetables & tortillas</div><div class="item-price">$16.00</div></div>
+<div class="item"><div class="item-name">Menudo</div><div class="item-desc">Traditional beef tripe soup</div><div class="item-price">$17.00</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- MARISCOS SOUP -->
+<div id="mariscos_soup" class="modal"><div class="modal-content">
+
+<h3>Mariscos Soup</h3>
+
+<div class="item"><div class="item-name">7 Mares</div><div class="item-desc">Fish, shrimp, octopus, clams & crab</div><div class="item-price">$21.99</div></div>
+<div class="item"><div class="item-name">Caldo de Pescado</div><div class="item-desc">Chunks of fish with vegetables</div><div class="item-price">$18.99</div></div>
+<div class="item"><div class="item-name">Caldo de Camarón</div><div class="item-desc">Shrimp soup with vegetables</div><div class="item-price">$18.99</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- MARISCOS -->
+<div id="mariscos" class="modal"><div class="modal-content">
+
+<h3>Mariscos</h3>
+
+<div class="item"><div class="item-name">Garlic Shrimp Plate</div><div class="item-desc">Shrimp with garlic sauce, rice & beans</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Diabla Shrimp Plate</div><div class="item-desc">Spicy shrimp, rice & beans</div><div class="item-price">$18.50</div></div>
+<div class="item"><div class="item-name">Shrimp Cocktail</div><div class="item-desc">Shrimp, tomato, cilantro & avocado</div><div class="item-price">$19.50</div></div>
+<div class="item"><div class="item-name">Ceviche Tostada</div><div class="item-desc">Shrimp ceviche on tostada</div><div class="item-price">$8.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- APPETIZER -->
+<div id="appetizer" class="modal"><div class="modal-content">
+
+<h3>Appetizer</h3>
+
+<div class="item"><div class="item-name">Guacamole & Chips</div><div class="item-desc">Fresh guacamole with tortilla chips</div><div class="item-price">$6.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- EXTRAS -->
+<div id="extras" class="modal"><div class="modal-content">
+
+<h3>Extras</h3>
+
+<div class="item"><div class="item-name">Sour Cream</div><div class="item-price">$1.50</div></div>
+<div class="item"><div class="item-name">Guacamole</div><div class="item-price">$1.50</div></div>
+<div class="item"><div class="item-name">Pico de Gallo</div><div class="item-price">$1.50</div></div>
+<div class="item"><div class="item-name">Beans</div><div class="item-price">$1.50</div></div>
+<div class="item"><div class="item-name">Rice</div><div class="item-price">$1.50</div></div>
+<div class="item"><div class="item-name">Cheese</div><div class="item-price">$1.50</div></div>
+<div class="item"><div class="item-name">Enchilada Sauce on Top</div><div class="item-price">$2.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- SIDES -->
+<div id="sides" class="modal"><div class="modal-content">
+
+<h3>Sides</h3>
+
+<div class="item"><div class="item-name">Rice 8oz</div><div class="item-price">$4.50</div></div>
+<div class="item"><div class="item-name">Beans 8oz</div><div class="item-price">$4.50</div></div>
+<div class="item"><div class="item-name">Carrots</div><div class="item-price">$2.00</div></div>
+<div class="item"><div class="item-name">Chiles Toreados</div><div class="item-price">$1.50</div></div>
+<div class="item"><div class="item-name">Guacamole</div><div class="item-price">$5.50</div></div>
+<div class="item"><div class="item-name">Salsa</div><div class="item-price">$3.50</div></div>
+<div class="item"><div class="item-name">Chips</div><div class="item-price">$3.50</div></div>
+<div class="item"><div class="item-name">French Fries</div><div class="item-price">$4.50</div></div>
+<div class="item"><div class="item-name">Creamy Chipotle</div><div class="item-price">$3.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- KIDS MENU -->
+<div id="kids" class="modal"><div class="modal-content">
+
+<h3>Kids Menu</h3>
+
+<div class="item"><div class="item-name">Mini Cheese Quesadilla</div><div class="item-desc">Served with rice or fries & juice</div><div class="item-price">$8.50</div></div>
+<div class="item"><div class="item-name">2 Rolled Tacos w/ Cheese</div><div class="item-desc">Served with rice or fries & juice</div><div class="item-price">$8.50</div></div>
+<div class="item"><div class="item-name">Mini Beans & Cheese Burrito</div><div class="item-desc">Served with rice or fries & juice</div><div class="item-price">$8.50</div></div>
+<div class="item"><div class="item-name">Chicken Nuggets</div><div class="item-desc">Served with fries & juice</div><div class="item-price">$8.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- AGUAS FRESCAS -->
+<div id="aguas" class="modal"><div class="modal-content">
+
+<h3>Aguas Frescas</h3>
+
+<div class="item"><div class="item-name">Lime & Cucumber</div><div class="item-price">$6.50</div></div>
+<div class="item"><div class="item-name">Horchata</div><div class="item-price">$6.50</div></div>
+<div class="item"><div class="item-name">Jamaica</div><div class="item-price">$6.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- IMPORTED BEERS -->
+<div id="imported" class="modal"><div class="modal-content">
+
+<h3>Imported Beers</h3>
+
+<div class="item"><div class="item-name">Corona</div><div class="item-price">$7.50</div></div>
+<div class="item"><div class="item-name">Heineken Original</div><div class="item-price">$7.50</div></div>
+<div class="item"><div class="item-name">Lager</div><div class="item-price">$7.50</div></div>
+<div class="item"><div class="item-name">Dos Equis Lager</div><div class="item-price">$7.50</div></div>
+<div class="item"><div class="item-name">Especial</div><div class="item-price">$7.50</div></div>
+<div class="item"><div class="item-name">Negra Modelo</div><div class="item-price">$7.50</div></div>
+<div class="item"><div class="item-name">Modelo Especial</div><div class="item-price">$7.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- DOMESTIC BEERS -->
+<div id="domestic" class="modal"><div class="modal-content">
+
+<h3>Domestic Beers</h3>
+
+<div class="item"><div class="item-name">Michelob Ultra</div><div class="item-price">$7.50</div></div>
+<div class="item"><div class="item-name">Bud Light</div><div class="item-price">$7.50</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- DRAFT BEERS -->
+<div id="draft" class="modal"><div class="modal-content">
+
+<h3>Draft Beers</h3>
+
+<div class="item"><div class="item-name">Michelob Ultra</div><div class="item-price">$6.00</div></div>
+<div class="item"><div class="item-name">Modelo Especial</div><div class="item-price">$6.00</div></div>
+<div class="item"><div class="item-name">Corona</div><div class="item-price">$6.00</div></div>
+<div class="item"><div class="item-name">Dos Equis Lager Especial</div><div class="item-price">$6.00</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- WINES & MARGARITAS -->
+<div id="wines" class="modal"><div class="modal-content">
+
+<h3>Wines & Margaritas</h3>
+
+<div class="item"><div class="item-name">Golden Spark Margarita</div><div class="item-desc">Sparkling wine, lime juice & agave</div><div class="item-price">$10.00</div></div>
+<div class="item"><div class="item-name">Mango Rose Spritz</div><div class="item-desc">Rose wine, mango puree & lime</div><div class="item-price">$10.00</div></div>
+<div class="item"><div class="item-name">Spicy White Wine Margarita</div><div class="item-desc">White wine, jalapeño & lime</div><div class="item-price">$10.00</div></div>
+<div class="item"><div class="item-name">Lime Glow Margarita</div><div class="item-desc">White wine & lime juice</div><div class="item-price">$10.00</div></div>
+<div class="item"><div class="item-name">Strawberry Rose Crush</div><div class="item-desc">Rose wine & strawberry puree</div><div class="item-price">$10.00</div></div>
+
+<div class="item"><div class="item-name">Michelada Blanco</div><div class="item-desc">White wine, lime & spices</div><div class="item-price">$10.00</div></div>
+<div class="item"><div class="item-name">Pineapple Sparkler</div><div class="item-desc">Pineapple juice & sparkling wine</div><div class="item-price">$10.00</div></div>
+<div class="item"><div class="item-name">Cucumber Mint Spritzer</div><div class="item-desc">Cucumber, mint & lime</div><div class="item-price">$10.00</div></div>
+<div class="item"><div class="item-name">Crimson Sunset Margarita</div><div class="item-desc">Red wine, lime juice & orange</div><div class="item-price">$10.00</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<!-- DRINKS -->
+<div id="drinks" class="modal"><div class="modal-content">
+
+<h3>Drinks</h3>
+
+<div class="item"><div class="item-name">Can Soda</div><div class="item-price">$2.00</div></div>
+<div class="item"><div class="item-name">Bottled Water</div><div class="item-price">$2.50</div></div>
+<div class="item"><div class="item-name">Mexican Coke</div><div class="item-price">$3.75</div></div>
+<div class="item"><div class="item-name">Energy Drink</div><div class="item-price">$4.00</div></div>
+<div class="item"><div class="item-name">Drip Coffee</div><div class="item-price">$3.50</div></div>
+<div class="item"><div class="item-name">Cold Brew</div><div class="item-price">$5.25</div></div>
+<div class="item"><div class="item-name">Iced Coffee</div><div class="item-price">$4.75</div></div>
+<div class="item"><div class="item-name">Jarritos & Sangrias</div><div class="item-price">$3.50</div></div>
+<div class="item"><div class="item-name">Orange or Apple Juice</div><div class="item-price">$5.25</div></div>
+<div class="item"><div class="item-name">Ice Tea</div><div class="item-price">$4.75</div></div>
+ <div class="modal-footer">
+    <button class="close" onclick="closeModal()">Cerrar</button>
+  </div></div></div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
